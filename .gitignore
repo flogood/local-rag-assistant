@@ -1,0 +1,10 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore local vector databases
+vector_db/
+vector_db_local/
+
+# Ignore system log files
+*.log
